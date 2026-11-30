@@ -1,0 +1,302 @@
+<div class="catalog-page">
+    <!-- CABECERA -->
+    <header class="top-header">
+        <div class="header-inner">
+            <a href="#" class="brand">
+                <div class="brand-logo">
+                    <img src="assets/logo.png" alt="Logo KALZZE" width="46" height="46" />
+                </div>
+                <div class="brand-text">
+                    <h1>Catálogo Kalzze</h1>
+                    <span>Tienda Física</span>
+                </div>
+            </a>
+
+            <button class="cart-btn" type="button">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                Carrito
+                <span class="cart-badge">{{ cartCount }}</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- BUSCADOR, BOTÓN FILTRAR Y CATEGORÍAS -->
+    <section class="controls-section">
+        <div class="controls-inner">
+            <div class="search-row">
+                <div class="search-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="text" [(ngModel)]="searchTerm" (ngModelChange)="onFilterChange()"
+                        placeholder="Buscar por palabras clave, código o nombre..." />
+                </div>
+
+                <button class="filter-btn" type="button" [class.active]="showFilters"
+                    (click)="showFilters = !showFilters">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 4h18l-7 8v6l-4 2v-8L3 4z"></path>
+                    </svg>
+                    Filtrar
+                </button>
+            </div>
+
+            <!-- Panel desplegable de filtros -->
+            @if (showFilters) {
+            <div class="filter-panel">
+                <div class="filter-group">
+                    <label for="sortSelect">Ordenar:</label>
+                    <select id="sortSelect" [(ngModel)]="sortBy" (ngModelChange)="onFilterChange()">
+                        <option value="default">Destacados</option>
+                        <option value="price-asc">Precio: menor a mayor</option>
+                        <option value="price-desc">Precio: mayor a menor</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="maxPriceInput">Precio máx (S/):</label>
+                    <input type="number" id="maxPriceInput" [(ngModel)]="maxPrice" (ngModelChange)="onFilterChange()"
+                        placeholder="Ej. 200" min="0" class="price-input" />
+                </div>
+
+                <div class="filter-group">
+                    <label>
+                        <input type="checkbox" [(ngModel)]="onlyDiscount" (ngModelChange)="onFilterChange()" />
+                        Solo con descuento
+                    </label>
+                </div>
+
+                <button class="filter-reset" type="button" (click)="resetFilters()">
+                    Limpiar filtros
+                </button>
+            </div>
+            }
+
+            <!-- Categorías -->
+            <nav class="categories-bar">
+                @for (cat of categories; track cat) {
+                <button type="button" class="cat-pill" [class.active]="selectedCategory === cat"
+                    (click)="selectCategory(cat)">
+                    {{ cat }}
+                </button>
+                }
+            </nav>
+        </div>
+    </section>
+
+    <!-- GRILLA DE PRODUCTOS Y PAGINACIÓN -->
+    <main class="main-container">
+        <div class="products-grid">
+            @for (p of paginatedProducts; track p.id) {
+            <article class="product-card">
+                <div class="card-image-wrap">
+                    @if (p.discount) {
+                    <span class="discount-badge">{{ p.discount }}</span>
+                    }
+                    <img [src]="p.image" [alt]="p.title" loading="lazy" />
+                </div>
+
+                <div class="card-body">
+                    <div class="product-brand">{{ p.brand }}</div>
+                    <h2 class="product-title">{{ p.title }}</h2>
+
+                    <div class="product-meta">
+                        <span class="meta-tag">
+                            <span class="color-dot" [style.background-color]="p.colorHex"></span>
+                            COLOR : {{ p.color }}
+                        </span>
+                        <span class="meta-tag">TALLA : {{ p.size }}</span>
+                    </div>
+
+                    <div class="card-pricing">
+                        <div class="current-price">S/ {{ p.price | number:'1.2-2' }}</div>
+                        @if (p.oldPrice) {
+                        <div class="old-price-wrap">
+                            <span class="old-price-label">Antes:</span>
+                            <span class="old-price">S/ {{ p.oldPrice | number:'1.2-2' }}</span>
+                        </div>
+                        }
+                    </div>
+                </div>
+
+                <button class="card-footer-btn" type="button" (click)="verDetalle(p)">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    VER DETALLE
+                </button>
+            </article>
+            } @empty {
+            <div class="empty-state">
+                No se encontraron productos con los filtros seleccionados.
+            </div>
+            }
+        </div>
+
+        <!-- Paginación inferior -->
+        <div class="pagination-wrap">
+            <button type="button" class="page-btn" [disabled]="currentPage === 1" (click)="goToPage(currentPage - 1)">
+                &laquo;
+            </button>
+
+            @for (page of pagesArray; track page) {
+            <button type="button" class="page-btn" [class.active]="page === currentPage" (click)="goToPage(page)">
+                {{ page }}
+            </button>
+            }
+
+            <button type="button" class="page-btn" [disabled]="currentPage === totalPages"
+                (click)="goToPage(currentPage + 1)">
+                &raquo;
+            </button>
+        </div>
+    </main>
+
+    <!-- MODAL DE DETALLE DE PRODUCTO -->
+    @if (selectedProduct) {
+    <div class="modal-backdrop" (click)="closeModal()">
+        <div class="modal-dialog" (click)="$event.stopPropagation()">
+
+            <!-- Cabecera del Modal -->
+            <div class="modal-header">
+                <h3>Producto</h3>
+                <button type="button" class="modal-close-btn" (click)="closeModal()" aria-label="Cerrar">
+                    &times;
+                </button>
+            </div>
+
+            <!-- Cuerpo en 2 columnas -->
+            <div class="modal-body">
+
+                <!-- COLUMNA IZQUIERDA: Miniaturas + Imagen con Zoom -->
+                <div class="modal-gallery">
+                    <div class="thumbs-row">
+                        @for (img of currentProductImages; track $index) {
+                        <button type="button" class="thumb-btn" [class.active]="$index === activeImageIndex"
+                            (click)="selectImage($index)">
+                            <img [src]="img" [alt]="selectedProduct.title" referrerpolicy="no-referrer" />
+                        </button>
+                        }
+                    </div>
+
+                    <div class="main-image-container">
+                        @if (currentProductImages.length > 1) {
+                        <button type="button" class="nav-arrow left" (click)="prevImage()">&#8249;</button>
+                        }
+
+                        <div class="zoom-stage" (mousemove)="onZoomMove($event)" (mouseleave)="onZoomLeave()"
+                            (click)="isZoomed = !isZoomed">
+                            <img [src]="currentProductImages[activeImageIndex]" [alt]="selectedProduct.title"
+                                [class.zoomed]="isZoomed" [style.transform-origin]="zoomOrigin"
+                                referrerpolicy="no-referrer" />
+                        </div>
+
+                        @if (currentProductImages.length > 1) {
+                        <button type="button" class="nav-arrow right" (click)="nextImage()">&#8250;</button>
+                        }
+                    </div>
+                    <span class="zoom-hint">Pasa el cursor o toca la imagen para hacer zoom</span>
+                </div>
+
+                <!-- COLUMNA DERECHA: Información, Tallas, Descripción y WhatsApp -->
+                <div class="modal-info">
+                    <div class="info-category">{{ selectedProduct.category }}</div>
+                    <h2 class="info-title">
+                        {{ selectedProduct.title }} · {{ selectedProduct.code }}
+                    </h2>
+
+                    <div class="info-pills">
+                        <span class="meta-tag">
+                            <span class="color-dot" [style.background-color]="selectedProduct.colorHex"></span>
+                            COLOR : {{ selectedProduct.color }}
+                        </span>
+                        @if (selectedSize) {
+                        <span class="meta-tag">TALLA : {{ selectedSize }}</span>
+                        }
+                    </div>
+
+                    <div class="info-code">
+                        Cód. {{ selectedProduct.code }} · {{ selectedProduct.brand }}
+                    </div>
+
+                    <div class="info-pricing">
+                        @if (selectedProduct.oldPrice) {
+                        <span class="info-old-price">S/ {{ selectedProduct.oldPrice | number:'1.2-2' }}</span>
+                        }
+                        <span class="info-current-price">S/ {{ selectedProduct.price | number:'1.2-2' }}</span>
+                        @if (selectedProduct.discount) {
+                        <span class="info-discount-badge">-{{ selectedProduct.discount }}</span>
+                        }
+                    </div>
+
+                    <!-- Selector de Tallas -->
+                    <div class="size-section">
+                        <div class="section-label-row">
+                            <span class="section-label">TALLA</span>
+                            <span class="section-value">{{ selectedSize }}</span>
+                        </div>
+                        <div class="size-grid">
+                            @for (talla of selectedProduct.availableSizes; track talla) {
+                            <button type="button" class="size-btn" [class.active]="selectedSize === talla"
+                                (click)="selectedSize = talla">
+                                {{ talla }}
+                            </button>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- Descripción / Detalles -->
+                    <div class="tabs-section">
+                        <div class="tabs-header">
+                            <button type="button" class="tab-btn" [class.active]="activeTab === 'descripcion'"
+                                (click)="activeTab = 'descripcion'">
+                                DESCRIPCIÓN
+                            </button>
+                            @if (selectedProduct.details) {
+                            <button type="button" class="tab-btn" [class.active]="activeTab === 'detalles'"
+                                (click)="activeTab = 'detalles'">
+                                DETALLES
+                            </button>
+                            }
+                        </div>
+                        <div class="tab-content">
+                            @if (activeTab === 'descripcion') {
+                            <p>{{ selectedProduct.description }}</p>
+                            } @else {
+                            <p>{{ selectedProduct.details }}</p>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- Cantidad y Botón WhatsApp -->
+                    <div class="modal-actions">
+                        <div class="qty-row">
+                            <div class="qty-selector">
+                                <button type="button" (click)="changeQuantity(-1)">−</button>
+                                <span>{{ quantity }}</span>
+                                <button type="button" (click)="changeQuantity(1)">+</button>
+                            </div>
+                        </div>
+
+                        <button type="button" class="whatsapp-btn" (click)="comprarPorWhatsapp()">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12.031 2C6.508 2 2.02 6.488 2.02 12.011c0 1.766.462 3.49 1.339 5.01L2 22l5.106-1.339a9.953 9.953 0 0 0 4.925 1.298h.004c5.522 0 10.01-4.488 10.01-10.011C22.045 6.488 17.554 2 12.031 2zm5.828 14.234c-.246.693-1.433 1.326-1.996 1.409-.513.077-1.178.109-1.901-.121-.443-.141-1.013-.331-1.742-.646-3.063-1.323-5.063-4.415-5.216-4.619-.153-.205-1.246-1.658-1.246-3.163 0-1.505.788-2.244 1.068-2.551.28-.306.611-.383.815-.383.204 0 .408.002.586.011.189.009.442-.072.691.528.255.613.866 2.117.943 2.271.076.153.127.332.025.536-.102.204-.153.332-.306.51-.153.179-.322.399-.459.536-.153.153-.312.319-.134.626.179.306.793 1.309 1.703 2.12 1.17 1.043 2.156 1.366 2.462 1.519.306.153.485.128.663-.077.179-.204.765-.893.969-1.199.204-.306.408-.255.689-.153.28.102 1.784.842 2.09.995.306.153.51.23.586.357.077.128.077.74-.169 1.433z" />
+                            </svg>
+                            SOLICITAR POR WHATSAPP
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    }
+</div>
