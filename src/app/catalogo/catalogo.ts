@@ -90,7 +90,7 @@ export class CatalogoComponent {
       size: '38 - 40',
       availableSizes: ['38', '39', '40'],
       price: 165.0,
-      oldPrice: 199.0,
+      oldPrice: 219.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -118,7 +118,7 @@ export class CatalogoComponent {
       size: '37 - 40',
       availableSizes: ['37', '38', '39', '40'],
       price: 165.0,
-      oldPrice: 199.0,
+      oldPrice: 219.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
