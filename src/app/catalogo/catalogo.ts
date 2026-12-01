@@ -67,9 +67,9 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1elUkCy29b7DokScDqwt3pBzF-rm2ocKt&sz=w1000',
+      image: 'https://drive.google.com/thumbnail?id=100_VzBU0i8zzoHAcGdo7wK2ugKqoz-_s&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1elUkCy29b7DokScDqwt3pBzF-rm2ocKt&sz=w1000',
+        'https://drive.google.com/thumbnail?id=100_VzBU0i8zzoHAcGdo7wK2ugKqoz-_s&sz=w1600',
         'https://drive.google.com/thumbnail?id=1mIdjP_eY6G3Uih1yDKPbh1iL8WcuXLT1&sz=w1600',
         'https://drive.google.com/thumbnail?id=110-VAvJ9T7yalAjIHjL6CgPk2gwoUcWn&sz=w1600',
         'https://drive.google.com/thumbnail?id=1zJm3fD1ibl7y1kMXH6KOtsy2LZ8n84A6&sz=w1600'
