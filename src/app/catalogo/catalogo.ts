@@ -60,8 +60,8 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '37 - 40',
       availableSizes: ['37', '38', '39', '40'],
-      price: 185.0,
-      oldPrice: 219.9,
+      price: 165.0,
+      oldPrice: 219.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -89,8 +89,8 @@ export class CatalogoComponent {
       colorHex: '#000000ff',
       size: '38 - 40',
       availableSizes: ['38', '39', '40'],
-      price: 185.0,
-      oldPrice: 219.9,
+      price: 165.0,
+      oldPrice: 199.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -117,8 +117,8 @@ export class CatalogoComponent {
       colorHex: '#F5F5DC',
       size: '37 - 40',
       availableSizes: ['37', '38', '39', '40'],
-      price: 185.0,
-      oldPrice: 219.9,
+      price: 165.0,
+      oldPrice: 199.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -145,8 +145,8 @@ export class CatalogoComponent {
       colorHex: '#808080ff',
       size: '37 - 39',
       availableSizes: ['37', '38', '39'],
-      price: 145.0,
-      oldPrice: 199.9,
+      price: 139.0,
+      oldPrice: 199.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -172,8 +172,8 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '37 - 39',
       availableSizes: ['37', '38', '39'],
-      price: 145.0,
-      oldPrice: 199.9,
+      price: 139.0,
+      oldPrice: 199.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -199,8 +199,8 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '36 - 39',
       availableSizes: ['36', '37', '38', '39'],
-      price: 149.0,
-      oldPrice: 199.9,
+      price: 139.0,
+      oldPrice: 199.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -226,8 +226,8 @@ export class CatalogoComponent {
       colorHex: '#f5f5dc',
       size: '37 - 39',
       availableSizes: ['37', '38', '39'],
-      price: 149.0,
-      oldPrice: 199.9,
+      price: 139.0,
+      oldPrice: 199.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -253,7 +253,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '37 - 40',
       availableSizes: ['37', '38', '39', '40'],
-      price: 159.0,
+      price: 145.0,
       oldPrice: 199.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -281,8 +281,8 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '36 - 40',
       availableSizes: ['36', '37', '38', '39', '40'],
-      price: 145.0,
-      oldPrice: 189.9,
+      price: 125.0,
+      oldPrice: 189.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -311,7 +311,7 @@ export class CatalogoComponent {
       colorHex: '#808080ff',
       size: '40 - 42',
       availableSizes: ['40', '41', '42'],
-      price: 149.0,
+      price: 139.0,
       oldPrice: 199.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -339,8 +339,8 @@ export class CatalogoComponent {
       colorHex: '#f5f5dc',
       size: '42 - 44',
       availableSizes: ['42', '43', '44'],
-      price: 145.0,
-      oldPrice: 189.9,
+      price: 139.0,
+      oldPrice: 189.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -367,7 +367,7 @@ export class CatalogoComponent {
       colorHex: '#ffffffff',
       size: '36 - 38',
       availableSizes: ['36', '37', '38'],
-      price: 119.0,
+      price: 109.0,
       oldPrice: 145.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -395,7 +395,7 @@ export class CatalogoComponent {
       colorHex: '#f5f5dc',
       size: '36 - 38',
       availableSizes: ['36', '37', '38'],
-      price: 119.0,
+      price: 109.0,
       oldPrice: 145.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -423,7 +423,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '37 - 38',
       availableSizes: ['37', '38'],
-      price: 125.0,
+      price: 115.0,
       oldPrice: 160.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -451,7 +451,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '36 - 38',
       availableSizes: ['36', '37', '38'],
-      price: 129.0,
+      price: 115.0,
       oldPrice: 160.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -479,7 +479,7 @@ export class CatalogoComponent {
       colorHex: '#000000ff',
       size: '38 - 40',
       availableSizes: ['38', '39', '40'],
-      price: 139.0,
+      price: 125.0,
       oldPrice: 160.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -507,7 +507,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '37 - 38',
       availableSizes: ['37', '38'],
-      price: 129.0,
+      price: 119.0,
       oldPrice: 160.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -535,7 +535,7 @@ export class CatalogoComponent {
       colorHex: '#808080ff',
       size: '36 - 38',
       availableSizes: ['36', '37', '38'],
-      price: 129.0,
+      price: 119.0,
       oldPrice: 160.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -563,7 +563,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '35 - 37',
       availableSizes: ['35', '36', '37'],
-      price: 119.0,
+      price: 109.0,
       oldPrice: 163.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -591,7 +591,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '35 - 38',
       availableSizes: ['35', '36', '37', '38'],
-      price: 129.0,
+      price: 109.0,
       oldPrice: 163.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -619,7 +619,7 @@ export class CatalogoComponent {
       colorHex: '#f5f5dc',
       size: '36 - 37',
       availableSizes: ['36', '37'],
-      price: 159.0,
+      price: 145.0,
       oldPrice: 169.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -647,7 +647,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '35 - 39',
       availableSizes: ['35', '37'],
-      price: 159.0,
+      price: 145.0,
       oldPrice: 169.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -675,7 +675,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '35 - 37',
       availableSizes: ['35', '36', '37'],
-      price: 159.0,
+      price: 145.0,
       oldPrice: 169.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -703,7 +703,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '36 - 40',
       availableSizes: ['36', '37', '38', '39', '40'],
-      price: 169.0,
+      price: 145.0,
       oldPrice: 189.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -731,7 +731,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '36 - 38',
       availableSizes: ['36', '37', '38'],
-      price: 125.0,
+      price: 119.0,
       oldPrice: 160.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -759,7 +759,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '35 - 38',
       availableSizes: ['35', '36', '37', '38'],
-      price: 125.0,
+      price: 119.0,
       oldPrice: 160.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -788,7 +788,7 @@ export class CatalogoComponent {
       size: '38 - 40',
       availableSizes: ['38', '39', '40'],
       price: 140.0,
-      oldPrice: 169.0,
+      oldPrice: 170.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -813,8 +813,8 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '39 - 41',
       availableSizes: ['39', '40', '41'],
-      price: 159.0,
-      oldPrice: 169.0,
+      price: 155.0,
+      oldPrice: 170.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -823,6 +823,7 @@ export class CatalogoComponent {
       image: 'https://drive.google.com/thumbnail?id=1J-P6TrwM9YAmTdaiR5vCeTHSI8qTENwh&sz=w1600',
       images: [
         'https://drive.google.com/thumbnail?id=1J-P6TrwM9YAmTdaiR5vCeTHSI8qTENwh&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1ytsLTYx-uABxi9-K6CKE5FuAl7RpJfjS&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -840,8 +841,8 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '39 - 41',
       availableSizes: ['39', '40', '41'],
-      price: 159.0,
-      oldPrice: 169.0,
+      price: 155.0,
+      oldPrice: 170.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -868,8 +869,8 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '39 - 40',
       availableSizes: ['39', '40'],
-      price: 159.0,
-      oldPrice: 169.0,
+      price: 155.0,
+      oldPrice: 170.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -896,8 +897,8 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '38 - 40',
       availableSizes: ['38', '40'],
-      price: 159.0,
-      oldPrice: 169.0,
+      price: 155.0,
+      oldPrice: 170.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -924,8 +925,8 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '39 - 41',
       availableSizes: ['39', '40', '41'],
-      price: 159.0,
-      oldPrice: 169.0,
+      price: 155.0,
+      oldPrice: 170.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -952,8 +953,8 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '39 - 41',
       availableSizes: ['39', '40', '41'],
-      price: 159.0,
-      oldPrice: 169.0,
+      price: 155.0,
+      oldPrice: 170.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -980,7 +981,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '39 - 41',
       availableSizes: ['39', '40', '41'],
-      price: 129.0,
+      price: 119.0,
       oldPrice: 154.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1007,7 +1008,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '40 - 41',
       availableSizes: ['40', '41'],
-      price: 129.0,
+      price: 125.0,
       oldPrice: 155.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1034,7 +1035,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '38 - 41',
       availableSizes: ['38', '40', '41'],
-      price: 135.0,
+      price: 125.0,
       oldPrice: 155.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1061,7 +1062,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '38 - 41',
       availableSizes: ['38', '40', '41'],
-      price: 135.0,
+      price: 119.0,
       oldPrice: 155.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1088,7 +1089,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '39 - 41',
       availableSizes: ['39', '40', '41'],
-      price: 129.0,
+      price: 119.0,
       oldPrice: 154.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1115,7 +1116,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '39 - 41',
       availableSizes: ['38', '39', '40'],
-      price: 128.0,
+      price: 109.0,
       oldPrice: 154.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1142,8 +1143,8 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '39 - 43',
       availableSizes: ['39', '40', '41', '43'],
-      price: 159.0,
-      oldPrice: 169.0,
+      price: 145.0,
+      oldPrice: 170.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
@@ -1170,7 +1171,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '40 - 42',
       availableSizes: ['40', '41', '42'],
-      price: 145.0,
+      price: 125.0,
       oldPrice: 179.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1225,7 +1226,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '40 - 41',
       availableSizes: ['41', '43', '44'],
-      price: 145.0,
+      price: 130.0,
       oldPrice: 179.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1252,7 +1253,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '31 - 36',
       availableSizes: ['31', '32', '33', '34', '35', '36'],
-      price: 119.0,
+      price: 109.0,
       oldPrice: 145.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1280,7 +1281,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '31 - 36',
       availableSizes: ['31', '32', '33', '34', '35', '36'],
-      price: 115.0,
+      price: 109.0,
       oldPrice: 145.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1307,7 +1308,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '30 - 35',
       availableSizes: ['30', '31', '32', '33', '34', '35'],
-      price: 125.0,
+      price: 105.0,
       oldPrice: 145.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1335,7 +1336,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '31 - 36',
       availableSizes: ['31', '32', '33', '34', '35', '36'],
-      price: 129.0,
+      price: 109.0,
       oldPrice: 155.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1363,7 +1364,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '31 - 36',
       availableSizes: ['31', '32', '33', '34', '35', '36'],
-      price: 129.0,
+      price: 119.0,
       oldPrice: 155.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1391,7 +1392,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '31 - 36',
       availableSizes: ['31', '32', '33', '34', '35'],
-      price: 119.0,
+      price: 109.0,
       oldPrice: 145.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1418,7 +1419,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '31 - 36',
       availableSizes: ['31', '32', '33', '34', '35', '36'],
-      price: 135.0,
+      price: 125.0,
       oldPrice: 169.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1446,7 +1447,7 @@ export class CatalogoComponent {
       colorHex: '#ffffff',
       size: '26 - 29',
       availableSizes: ['26', '27', '28', '29'],
-      price: 129.0,
+      price: 120.0,
       oldPrice: 159.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
@@ -1473,7 +1474,7 @@ export class CatalogoComponent {
       colorHex: '#000000',
       size: '26 - 31',
       availableSizes: ['27', '28', '29', '30', '31'],
-      price: 129.0,
+      price: 125.0,
       oldPrice: 145.0,
       get discount() {
         if (!this.oldPrice || this.oldPrice <= this.price) return null;
