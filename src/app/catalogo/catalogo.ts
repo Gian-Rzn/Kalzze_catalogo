@@ -374,9 +374,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1ChtqyoESXFSluyOiuqKyhFeetDY8BBoz&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1i-9R-ovdAmHEpYKp2uhNFaWwfXFwpzm8&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1ChtqyoESXFSluyOiuqKyhFeetDY8BBoz&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1i-9R-ovdAmHEpYKp2uhNFaWwfXFwpzm8&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -401,9 +402,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1ia_gFY8XbeXBvI-oEF5vTrBECoGWd7jP&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1vLOjRIYhrlJGBiMUbBB91iK5YsGnHZvl&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1ia_gFY8XbeXBvI-oEF5vTrBECoGWd7jP&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1vLOjRIYhrlJGBiMUbBB91iK5YsGnHZvl&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -428,9 +430,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1qrxHwF6PmnG0stzrlxHpGn4TM6hR9r5E&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1TUAadOvcF-jqxi0PBf-rNanDYFGrQTNl&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1qrxHwF6PmnG0stzrlxHpGn4TM6hR9r5E&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1TUAadOvcF-jqxi0PBf-rNanDYFGrQTNl&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -455,9 +458,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1xCwzuj4tHyMsUxL1eQNFf5GaoVwjRUCU&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1Ax81fZBGRy5Obg85aLYNRicKXTX19UlG&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1xCwzuj4tHyMsUxL1eQNFf5GaoVwjRUCU&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1Ax81fZBGRy5Obg85aLYNRicKXTX19UlG&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -485,6 +489,7 @@ export class CatalogoComponent {
       image: 'https://drive.google.com/thumbnail?id=1--Iq_UP5ziCFbZuxQa6ZV5igLrnI4HN2&sz=w1600',
       images: [
         'https://drive.google.com/thumbnail?id=1--Iq_UP5ziCFbZuxQa6ZV5igLrnI4HN2&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -509,9 +514,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1mAPviz2y8WJlavtqEPzlV2TwbbV1LFBk&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1bV4a1aLT7J3K8tom71Sio2yifaiRbnbO&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1mAPviz2y8WJlavtqEPzlV2TwbbV1LFBk&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1bV4a1aLT7J3K8tom71Sio2yifaiRbnbO&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -536,9 +542,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1kgLCsTpkhy7RA1zLFy3GjujJu5rY-Z3z&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1M_yNdM0hOssXd1R9SX2j2B05QAmDjViF&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1kgLCsTpkhy7RA1zLFy3GjujJu5rY-Z3z&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1M_yNdM0hOssXd1R9SX2j2B05QAmDjViF&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -563,9 +570,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1Q18dZ1YFkMIHD0qvJebgLvQ7AlfVXbVI&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=11wZmJcq9xcU5rZkrWDMfgbLZi1EieMsU&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1Q18dZ1YFkMIHD0qvJebgLvQ7AlfVXbVI&sz=w1600',
+        'https://drive.google.com/thumbnail?id=11wZmJcq9xcU5rZkrWDMfgbLZi1EieMsU&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -593,6 +601,7 @@ export class CatalogoComponent {
       image: 'https://drive.google.com/thumbnail?id=1IzkHdcJrCNmyz1xsguI6fUh0nx8VIN5d&sz=w1600',
       images: [
         'https://drive.google.com/thumbnail?id=1IzkHdcJrCNmyz1xsguI6fUh0nx8VIN5d&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -617,9 +626,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=12HaAWXk_UZ7IK7K3P8stJeV2OiyNbtjq&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1RYLiMKRBaBHonaJLgJIaSWgcoa7rd9u4&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=12HaAWXk_UZ7IK7K3P8stJeV2OiyNbtjq&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1RYLiMKRBaBHonaJLgJIaSWgcoa7rd9u4&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -644,9 +654,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=12HaAWXk_UZ7IK7K3P8stJeV2OiyNbtjq&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1aYEw_PxvbW1MOCtRtdETJ_YIgliBkx24&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=12HaAWXk_UZ7IK7K3P8stJeV2OiyNbtjq&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1aYEw_PxvbW1MOCtRtdETJ_YIgliBkx24&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -671,9 +682,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=156A0SjCypBaG5Sl_1YYLeU8IsgdavsJL&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1rzUYzK1gnv63DWXEmVC_XZM7vI3j-CvU&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=156A0SjCypBaG5Sl_1YYLeU8IsgdavsJL&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1rzUYzK1gnv63DWXEmVC_XZM7vI3j-CvU&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -698,9 +710,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1I-KT7PPj77AIn-e9MHK6pWcBwXDIguB_&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1B5TrNE2OysM61emweUYBVeUHpIr_O2q_&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1I-KT7PPj77AIn-e9MHK6pWcBwXDIguB_&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1B5TrNE2OysM61emweUYBVeUHpIr_O2q_&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1UM6KLGfKJd4YgAxDR3qLS-KyCqeR-aBH&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -725,9 +738,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1BavakJWoyMBsRLgt9Q_3oRfAbeyB1jwu&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1MSdPuPeE5OVn70i8mXVPvZiehjDEvWpD&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1BavakJWoyMBsRLgt9Q_3oRfAbeyB1jwu&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1MSdPuPeE5OVn70i8mXVPvZiehjDEvWpD&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -752,9 +766,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=10ZKD6j30BvVesOVFKhJS64QdCbVWA4li&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1H7KaoiSu5VDrXG3Q97jNX9YIVdpOSc5R&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=10ZKD6j30BvVesOVFKhJS64QdCbVWA4li&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1H7KaoiSu5VDrXG3Q97jNX9YIVdpOSc5R&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -779,9 +794,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1X0MLvaIm7RMY7UvhRYEbD1mJafzIM02E&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1QGx1ThWK2x3bUnKoE9FRA3MF4_-6dFJd&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1X0MLvaIm7RMY7UvhRYEbD1mJafzIM02E&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1QGx1ThWK2x3bUnKoE9FRA3MF4_-6dFJd&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1ytsLTYx-uABxi9-K6CKE5FuAl7RpJfjS&sz=w1600',
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
       details: 'Material exterior sintético de alta resistencia, plantilla acolchada y suela antideslizante.'
@@ -831,9 +847,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=14rmbJVi7wf65Ry5-526zDjgGK8NIt1Tr&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1OTM-UjIDmbifNbjRk9Rrnv951veKHIA8&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=14rmbJVi7wf65Ry5-526zDjgGK8NIt1Tr&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1OTM-UjIDmbifNbjRk9Rrnv951veKHIA8&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1ytsLTYx-uABxi9-K6CKE5FuAl7RpJfjS&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -858,9 +875,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1-fONZFO_BZKTUCTYoZDDukpK8FZNXyug&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1CIWC-MmE16azykq70A_PiL7KnclW5q6T&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1-fONZFO_BZKTUCTYoZDDukpK8FZNXyug&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1CIWC-MmE16azykq70A_PiL7KnclW5q6T&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1ytsLTYx-uABxi9-K6CKE5FuAl7RpJfjS&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -885,9 +903,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1TEzTTwpmlxYh1ZDZedxk4jeJi5S1dwMv&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1J3_36G5GgIJJkC5KD0gbDg6k885bpTw4&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1TEzTTwpmlxYh1ZDZedxk4jeJi5S1dwMv&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1J3_36G5GgIJJkC5KD0gbDg6k885bpTw4&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1ytsLTYx-uABxi9-K6CKE5FuAl7RpJfjS&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -912,9 +931,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=10m0BfncQp3SLJGu3YEjO8u0a_qrf3dkc&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=190pW_jX4m67soyRuQvCwRvRqT5uuPwDP&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=10m0BfncQp3SLJGu3YEjO8u0a_qrf3dkc&sz=w1600',
+        'https://drive.google.com/thumbnail?id=190pW_jX4m67soyRuQvCwRvRqT5uuPwDP&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1ytsLTYx-uABxi9-K6CKE5FuAl7RpJfjS&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -942,6 +962,7 @@ export class CatalogoComponent {
       image: 'https://drive.google.com/thumbnail?id=1vi__3iJ81IxEA7dnbCQRZmeN4GUaQNE4&sz=w1600',
       images: [
         'https://drive.google.com/thumbnail?id=1vi__3iJ81IxEA7dnbCQRZmeN4GUaQNE4&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1ytsLTYx-uABxi9-K6CKE5FuAl7RpJfjS&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1020,9 +1041,9 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1nlhFmfX24-PvPCNY0QcHhIm6UvjNRbif&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1cdDBfB5QZzGeNxdeCFwRGId9SzyAE_1U&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1nlhFmfX24-PvPCNY0QcHhIm6UvjNRbif&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1cdDBfB5QZzGeNxdeCFwRGId9SzyAE_1U&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1047,9 +1068,9 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1ADFAzk1wb3wE9EJn0ZU0ee1jgqzrHWG9&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1JZpSzp1WoEJO-m7hbKVa2r8uCJ8oTLW0&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1ADFAzk1wb3wE9EJn0ZU0ee1jgqzrHWG9&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1JZpSzp1WoEJO-m7hbKVa2r8uCJ8oTLW0&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1101,9 +1122,9 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1fxtgQ0wGgVs-k7MmNugQ_uPT1XPIWGTa&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1bcLtC4nBcp4zWAv8fMrIlokdJG1QgZyz&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1fxtgQ0wGgVs-k7MmNugQ_uPT1XPIWGTa&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1bcLtC4nBcp4zWAv8fMrIlokdJG1QgZyz&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1128,9 +1149,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1s9ebHtfhiwfcYuiXdUOMA7NMRqt8oYc3&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1bv_M2bjgh3rw3lIkShV-d3uhCpph-nm8&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1s9ebHtfhiwfcYuiXdUOMA7NMRqt8oYc3&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1bv_M2bjgh3rw3lIkShV-d3uhCpph-nm8&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1155,9 +1177,9 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1BioJ-U_dtH0jPJ2Flg9wYlkh9yjV-Ys-&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=16iiO_y7zb5VSueGGcpAFWtzhDI_TIZXB&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1BioJ-U_dtH0jPJ2Flg9wYlkh9yjV-Ys-&sz=w1600',
+        'https://drive.google.com/thumbnail?id=16iiO_y7zb5VSueGGcpAFWtzhDI_TIZXB&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1182,9 +1204,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=17Vkcg3tOYYbpIN-B_Qja-0Q3-ilUMd0u&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=108nWhQVhp4NG7eT3Zr1H781cK_MpSC8K&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=17Vkcg3tOYYbpIN-B_Qja-0Q3-ilUMd0u&sz=w1600',
+        'https://drive.google.com/thumbnail?id=108nWhQVhp4NG7eT3Zr1H781cK_MpSC8K&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1UM6KLGfKJd4YgAxDR3qLS-KyCqeR-aBH&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1209,9 +1232,9 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1oudEjA5zjqM6ipKfLTUqhx2Mipk1ZaED&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1kel48gbSFzWr8klRRNQL98zaGU_z8jQz&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1oudEjA5zjqM6ipKfLTUqhx2Mipk1ZaED&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1kel48gbSFzWr8klRRNQL98zaGU_z8jQz&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1236,9 +1259,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1X_DmIybvIh7xxnDeQk92kAn17cpMIKF8&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1yXuZxP-GwYctaduVvu9DzWW8VmuQEz3d&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1X_DmIybvIh7xxnDeQk92kAn17cpMIKF8&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1yXuZxP-GwYctaduVvu9DzWW8VmuQEz3d&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1UM6KLGfKJd4YgAxDR3qLS-KyCqeR-aBH&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1263,9 +1287,9 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1cTrtm3ddWxXxlrpK8YGHr1bbLL4hn7aJ&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=14gpoh_1L0czDoxc_8vHM9R1mLRaUQQRU&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1cTrtm3ddWxXxlrpK8YGHr1bbLL4hn7aJ&sz=w1600',
+        'https://drive.google.com/thumbnail?id=14gpoh_1L0czDoxc_8vHM9R1mLRaUQQRU&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1290,9 +1314,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1WoROQ7qDBD4rw9tbXK-4kEEhU3BzI8Xc&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1BNYc8MDyR6w-oKgrJ3EfO5W79IYWF1YQ&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1WoROQ7qDBD4rw9tbXK-4kEEhU3BzI8Xc&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1BNYc8MDyR6w-oKgrJ3EfO5W79IYWF1YQ&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1UM6KLGfKJd4YgAxDR3qLS-KyCqeR-aBH&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1317,9 +1342,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=17xDC4xQgyFKBeIiBB2apzeuPDTLiwtwd&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=11Q6-wOHEhY3PlhDePK4vMJpsngBGeTu-&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=17xDC4xQgyFKBeIiBB2apzeuPDTLiwtwd&sz=w1600',
+        'https://drive.google.com/thumbnail?id=11Q6-wOHEhY3PlhDePK4vMJpsngBGeTu-&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1UM6KLGfKJd4YgAxDR3qLS-KyCqeR-aBH&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1344,9 +1370,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1wznklmKmwD7LK6IZHcIApxeJWp9zJoIe&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1LIHiJRSwThzBIHq15kLc6ovlznPQIcKf&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1wznklmKmwD7LK6IZHcIApxeJWp9zJoIe&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1LIHiJRSwThzBIHq15kLc6ovlznPQIcKf&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1UM6KLGfKJd4YgAxDR3qLS-KyCqeR-aBH&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1371,9 +1398,9 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=13icBkLFQACqYKYka0b4OAYZNCQUezLWC&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=10vR9hpHpq03QlEQGRbOVXGENfg9o8mvM&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=13icBkLFQACqYKYka0b4OAYZNCQUezLWC&sz=w1600',
+        'https://drive.google.com/thumbnail?id=10vR9hpHpq03QlEQGRbOVXGENfg9o8mvM&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1398,9 +1425,10 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1ZKbBuVNbWqpmITj499JmGWpfOzBTRl65&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1mY1KVLUYEekKReMQJvde4LhqVrNlBfRb&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1ZKbBuVNbWqpmITj499JmGWpfOzBTRl65&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1mY1KVLUYEekKReMQJvde4LhqVrNlBfRb&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1UM6KLGfKJd4YgAxDR3qLS-KyCqeR-aBH&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1425,9 +1453,9 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1NeYa1EKZ0wWTSRCo3XC6AgcXRspMaBBI&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1ywH3aGCNYYHy7TPyuz76Cnbkb2OczNWG&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1NeYa1EKZ0wWTSRCo3XC6AgcXRspMaBBI&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1ywH3aGCNYYHy7TPyuz76Cnbkb2OczNWG&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -1452,9 +1480,9 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'https://drive.google.com/thumbnail?id=1bsIKzy_AAb4gYJefFAwh8w6FWC_tSk-q&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1_HHRXW-G2-yZH5Yxtn09yk7d4o8D3wcj&sz=w1600',
       images: [
-        'https://drive.google.com/thumbnail?id=1bsIKzy_AAb4gYJefFAwh8w6FWC_tSk-q&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1_HHRXW-G2-yZH5Yxtn09yk7d4o8D3wcj&sz=w1600',
 
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
