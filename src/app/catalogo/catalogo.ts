@@ -171,7 +171,7 @@ export class CatalogoComponent {
       color: 'Blanco',
       colorHex: '#ffffff',
       size: '37 - 39',
-      availableSizes: ['37', '38', '39'],
+      availableSizes: ['38', '39'],
       price: 139.0,
       oldPrice: 199.0,
       get discount() {
@@ -1418,7 +1418,7 @@ export class CatalogoComponent {
       color: 'Lila/Gris',
       colorHex: '#000000',
       size: '31 - 36',
-      availableSizes: ['31', '32', '33', '34', '35', '36'],
+      availableSizes: ['31', '32', '33', '34', '36'],
       price: 125.0,
       oldPrice: 169.0,
       get discount() {
