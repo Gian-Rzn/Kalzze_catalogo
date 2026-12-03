@@ -236,8 +236,8 @@ export class CatalogoComponent {
       image: 'https://drive.google.com/thumbnail?id=1AKGJXZ4GG98hTV0v795H9sStGR3otNM6&sz=w1600',
       images: [
         'https://drive.google.com/thumbnail?id=1AKGJXZ4GG98hTV0v795H9sStGR3otNM6&sz=w1600',
-        'https://drive.google.com/thumbnail?id=16G-OTszOTGoLFa23XhWcT39OZ4CDFUJG&sz=w1600',
-        'https://drive.google.com/thumbnail?id=1yR3i6rf0t7kfI7zD12bgzaDoH_cfQb-R&sz=w1600'
+        'https://drive.google.com/thumbnail?id=15NfTgWrkpoKt09tQq1W9P5WBxHH76STQ&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1xy2hBRNE6tFgOT-1JTjacGiwiyTY16fm&sz=w1600'
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
       details: 'Material exterior sintético de alta resistencia, plantilla acolchada y suela antideslizante.'
@@ -292,7 +292,6 @@ export class CatalogoComponent {
       images: [
         'https://drive.google.com/thumbnail?id=12z7IcrxEV2bJQTEIKm2gpZrXK4Ad7Ual&sz=w1600',
         'https://drive.google.com/thumbnail?id=1QBYom1DgTY4Wr5Bzk67ddFglT7F4GvX0&sz=w1600',
-        'https://drive.google.com/thumbnail?id=16HAlKL9mn3mEemuXykM41V6VQOF0HMJZ&sz=w1600',
         'https://drive.google.com/thumbnail?id=1aSgU9kX-iRQUqSgCCuultNVW8eMz75mO&sz=w1600'
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
@@ -645,7 +644,7 @@ export class CatalogoComponent {
       category: 'Urbanas',
       color: 'Blanco',
       colorHex: '#ffffff',
-      size: '35 - 39',
+      size: '35 - 37',
       availableSizes: ['35', '37'],
       price: 145.0,
       oldPrice: 169.0,
@@ -797,7 +796,7 @@ export class CatalogoComponent {
       image: 'https://drive.google.com/thumbnail?id=1QGx1ThWK2x3bUnKoE9FRA3MF4_-6dFJd&sz=w1600',
       images: [
         'https://drive.google.com/thumbnail?id=1QGx1ThWK2x3bUnKoE9FRA3MF4_-6dFJd&sz=w1600',
-        'https://drive.google.com/thumbnail?id=1ytsLTYx-uABxi9-K6CKE5FuAl7RpJfjS&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1hXk814Wuvsr_74MCr3L4mDOKfITfESyx&sz=w1600',
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
       details: 'Material exterior sintético de alta resistencia, plantilla acolchada y suela antideslizante.'
