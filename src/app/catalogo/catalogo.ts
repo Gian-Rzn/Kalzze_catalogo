@@ -1195,8 +1195,8 @@ export class CatalogoComponent {
       category: 'Outdoor',
       color: 'Negro',
       colorHex: '#000000',
-      size: '41 - 43',
-      availableSizes: ['41', '43', '44'],
+      size: '41 - 44',
+      availableSizes: ['41', '44'],
       price: 145.0,
       oldPrice: 189.0,
       get discount() {
@@ -1224,7 +1224,7 @@ export class CatalogoComponent {
       color: 'Negro/Blanco',
       colorHex: '#000000',
       size: '40 - 41',
-      availableSizes: ['41', '43', '44'],
+      availableSizes: ['40', '41'],
       price: 130.0,
       oldPrice: 179.0,
       get discount() {
@@ -1362,7 +1362,7 @@ export class CatalogoComponent {
       color: 'Negro/Blanco',
       colorHex: '#000000',
       size: '31 - 36',
-      availableSizes: ['31', '32', '33', '34', '35', '36'],
+      availableSizes: ['31', '32', '34', '35', '36'],
       price: 119.0,
       oldPrice: 155.0,
       get discount() {
@@ -1472,7 +1472,7 @@ export class CatalogoComponent {
       color: 'Negro/Blanco',
       colorHex: '#000000',
       size: '26 - 31',
-      availableSizes: ['27', '28', '29', '30', '31'],
+      availableSizes: ['27', '28', '30', '31'],
       price: 125.0,
       oldPrice: 145.0,
       get discount() {
