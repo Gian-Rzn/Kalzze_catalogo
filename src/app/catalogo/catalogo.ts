@@ -1565,7 +1565,7 @@ export class CatalogoComponent {
         const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
         return `${percent}%`;
       },
-      image: 'hhttps://drive.google.com/thumbnail?id=1vmyRPRCO2mIv17bFuUcZdKk8CyzCdpiE&sz=w1600',
+      image: 'https://drive.google.com/thumbnail?id=1vmyRPRCO2mIv17bFuUcZdKk8CyzCdpiE&sz=w1600',
       images: [
         'https://drive.google.com/thumbnail?id=1vmyRPRCO2mIv17bFuUcZdKk8CyzCdpiE&sz=w1600',
 
