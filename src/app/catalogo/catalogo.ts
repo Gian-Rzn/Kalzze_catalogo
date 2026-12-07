@@ -1520,14 +1520,14 @@ export class CatalogoComponent {
     },
 
     {
-      id: 52,
+      id: 53,
       code: 'TEN0042-A0130',
       brand: 'NEW ATHLETIC',
       title: 'New Athletic Urbanas Mastgrip Pro TEN0042-A0422 para Hombre',
       category: 'Urbanas',
       color: 'Gris',
       colorHex: '#808080ff',
-      size: '41 - 44',
+      size: '41 - 43',
       availableSizes: ['41', '42', '43'],
       price: 160.0,
       oldPrice: 219.0,
@@ -1542,6 +1542,60 @@ export class CatalogoComponent {
         'https://drive.google.com/thumbnail?id=13k5zJKCKCY3B2jskgtuLYb-asdiOF_DK&sz=w1600',
         'https://drive.google.com/thumbnail?id=1oW-lC31h4SB6aU_L_al0cf7z12GbxgAO&sz=w1600',
         'https://drive.google.com/thumbnail?id=1HCCM3EIorN9gnLYOzlx-Y6xRynCKwHZA&sz=w1600'
+      ],
+      description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
+      details: 'Material exterior sintético de alta resistencia, plantilla acolchada y suela antideslizante.'
+
+    },
+
+    {
+      id: 54,
+      code: '449M2',
+      brand: 'I-RUN',
+      title: 'I-RUN Outdoor 449M2 para Hombre',
+      category: 'Outdoor',
+      color: 'Negro/Gris',
+      colorHex: '#000000',
+      size: '41 - 43',
+      availableSizes: ['41', '42', '43'],
+      price: 139.0,
+      oldPrice: 189.0,
+      get discount() {
+        if (!this.oldPrice || this.oldPrice <= this.price) return null;
+        const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
+        return `${percent}%`;
+      },
+      image: 'hhttps://drive.google.com/thumbnail?id=1vmyRPRCO2mIv17bFuUcZdKk8CyzCdpiE&sz=w1600',
+      images: [
+        'https://drive.google.com/thumbnail?id=1vmyRPRCO2mIv17bFuUcZdKk8CyzCdpiE&sz=w1600',
+
+      ],
+      description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
+      details: 'Material exterior sintético de alta resistencia, plantilla acolchada y suela antideslizante.'
+
+    },
+
+    {
+      id: 55,
+      code: '449M4',
+      brand: 'I-RUN',
+      title: 'I-RUN Outdoor 449M4 para Hombre',
+      category: 'Outdoor',
+      color: 'Marrón',
+      colorHex: '#654321',
+      size: '41 - 43',
+      availableSizes: ['41', '42', '43'],
+      price: 139.0,
+      oldPrice: 189.0,
+      get discount() {
+        if (!this.oldPrice || this.oldPrice <= this.price) return null;
+        const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
+        return `${percent}%`;
+      },
+      image: 'https://drive.google.com/thumbnail?id=1BiUazK9-rDyq8zVO2oNIUg7vIgM2e7d7&sz=w1600',
+      images: [
+        'https://drive.google.com/thumbnail?id=1BiUazK9-rDyq8zVO2oNIUg7vIgM2e7d7&sz=w1600',
+
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
       details: 'Material exterior sintético de alta resistencia, plantilla acolchada y suela antideslizante.'
