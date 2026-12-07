@@ -88,7 +88,7 @@ export class CatalogoComponent {
       color: 'Negro',
       colorHex: '#000000ff',
       size: '38 - 40',
-      availableSizes: ['38', '39', '40'],
+      availableSizes: ['38', '40'],
       price: 165.0,
       oldPrice: 219.0,
       get discount() {
@@ -701,7 +701,7 @@ export class CatalogoComponent {
       color: 'Negro',
       colorHex: '#000000',
       size: '36 - 40',
-      availableSizes: ['36', '37', '38', '39', '40'],
+      availableSizes: ['36', '37', '38', '39'],
       price: 145.0,
       oldPrice: 189.0,
       get discount() {
@@ -809,7 +809,7 @@ export class CatalogoComponent {
       title: 'Punto Original Urbanas 26306-M4 para Hombre',
       category: 'Urbanas',
       color: 'Gris/Rojo',
-      colorHex: '#ffffff',
+      colorHex: '#808080ff',
       size: '39 - 41',
       availableSizes: ['39', '40', '41'],
       price: 155.0,
@@ -921,7 +921,7 @@ export class CatalogoComponent {
       title: 'Punto Original Urbanas 26310-M3 para Hombre',
       category: 'Urbanas',
       color: 'Gris/Negro/Naranja',
-      colorHex: '#000000',
+      colorHex: '#808080ff',
       size: '39 - 41',
       availableSizes: ['39', '40', '41'],
       price: 155.0,
@@ -1004,7 +1004,7 @@ export class CatalogoComponent {
       title: 'Punto Original Running EM0071-M7 para Hombre',
       category: 'Running',
       color: 'Gris',
-      colorHex: '#ffffff',
+      colorHex: '#808080ff',
       size: '40 - 41',
       availableSizes: ['40', '41'],
       price: 125.0,
@@ -1332,7 +1332,7 @@ export class CatalogoComponent {
       title: 'I-RUN Outdoor 425N9 para Niño(a)',
       category: 'Niños',
       color: 'Gris/Café',
-      colorHex: '#000000',
+      colorHex: '#808080ff',
       size: '31 - 36',
       availableSizes: ['31', '32', '33', '34', '35', '36'],
       price: 109.0,
@@ -1487,6 +1487,64 @@ export class CatalogoComponent {
       ],
       description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
       details: 'Material exterior sintético de alta resistencia con luces, plantilla acolchada y suela antideslizante.'
+
+    },
+
+    {
+      id: 52,
+      code: 'TEN0042-A0130',
+      brand: 'NEW ATHLETIC',
+      title: 'New Athletic Urbanas Mastgrip Pro TEN0042-A0130 para Hombre',
+      category: 'Urbanas',
+      color: 'Blanco/Negro',
+      colorHex: '#ffffff',
+      size: '41 - 44',
+      availableSizes: ['41', '42', '43', '44'],
+      price: 160.0,
+      oldPrice: 219.0,
+      get discount() {
+        if (!this.oldPrice || this.oldPrice <= this.price) return null;
+        const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
+        return `${percent}%`;
+      },
+      image: 'https://drive.google.com/thumbnail?id=1lBDXRdTu_rEopzJf9gmrVnKqz7nhXLUZ&sz=w1600',
+      images: [
+        'https://drive.google.com/thumbnail?id=1lBDXRdTu_rEopzJf9gmrVnKqz7nhXLUZ&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1dSlqtksHlKbgu1M9pq0z8NaDqRolHGKa&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1BN_dRJ8TDxOfOkaZ0AMEaIMvxRifuXFh&sz=w1600',
+        'https://drive.google.com/thumbnail?id=14elAWR5kJzZrZZMuMzMOGASt23LsnsAA&sz=w1600'
+      ],
+      description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
+      details: 'Material exterior sintético de alta resistencia, plantilla acolchada y suela antideslizante.'
+
+    },
+
+    {
+      id: 52,
+      code: 'TEN0042-A0130',
+      brand: 'NEW ATHLETIC',
+      title: 'New Athletic Urbanas Mastgrip Pro TEN0042-A0422 para Hombre',
+      category: 'Urbanas',
+      color: 'Gris',
+      colorHex: '#808080ff',
+      size: '41 - 44',
+      availableSizes: ['41', '42', '43'],
+      price: 160.0,
+      oldPrice: 219.0,
+      get discount() {
+        if (!this.oldPrice || this.oldPrice <= this.price) return null;
+        const percent = Math.round(((this.oldPrice - this.price) / this.oldPrice) * 100);
+        return `${percent}%`;
+      },
+      image: 'https://drive.google.com/thumbnail?id=1BG7AYXQg7JdmXBdvTA3jcfE-I_dgl17-&sz=w1600',
+      images: [
+        'https://drive.google.com/thumbnail?id=1BG7AYXQg7JdmXBdvTA3jcfE-I_dgl17-&sz=w1600',
+        'https://drive.google.com/thumbnail?id=13k5zJKCKCY3B2jskgtuLYb-asdiOF_DK&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1oW-lC31h4SB6aU_L_al0cf7z12GbxgAO&sz=w1600',
+        'https://drive.google.com/thumbnail?id=1HCCM3EIorN9gnLYOzlx-Y6xRynCKwHZA&sz=w1600'
+      ],
+      description: 'Brinda comodidad y estilo en cada paso con este calzado diseñado para acompañarte en tus actividades diarias con total seguridad.',
+      details: 'Material exterior sintético de alta resistencia, plantilla acolchada y suela antideslizante.'
 
     },
 
