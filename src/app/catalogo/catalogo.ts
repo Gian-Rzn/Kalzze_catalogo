@@ -22,8 +22,8 @@ export class CatalogoComponent implements OnInit {
     'Outdoor',
     'Running',
     'Life Style',
-    'Sandalias',
-    'Niños'
+    'Niños',
+    'Ofertas'
   ];
 
   // Estado de filtros y paginación
