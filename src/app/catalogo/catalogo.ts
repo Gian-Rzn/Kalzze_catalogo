@@ -18,12 +18,12 @@ export class CatalogoComponent implements OnInit {
   // Categorías
   categories: string[] = [
     'Todas',
+    'Ofertas',
     'Urbanas',
     'Outdoor',
     'Running',
     'Life Style',
-    'Niños',
-    'Ofertas'
+    'Niños'
   ];
 
   // Estado de filtros y paginación
