@@ -3,7 +3,7 @@ export interface Producto {
     code: string;              // Ej: "262528-131Q4" o "X24354-M9"
     brand: string;
     title: string;
-    category: 'Urbanas' | 'Outdoor' | 'Running' | 'Life Style' | 'Sandalias' | 'Tenis' | 'Niños';
+    categories: string[];      // Antes era category: string 'Urbanas' | 'Outdoor' | 'Running' | 'Life Style' | 'Sandalias' | 'Tenis' | 'Niños';
     color: string;
     colorHex: string;
     size: string;              // Rango para la tarjeta, ej: "38 - 43"

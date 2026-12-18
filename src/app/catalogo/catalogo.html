@@ -284,7 +284,7 @@
 
                 <!-- COLUMNA DERECHA: Información, Tallas, Descripción y WhatsApp -->
                 <div class="modal-info">
-                    <div class="info-category">{{ selectedProduct.category }}</div>
+                    <div class="info-category">{{ selectedProduct.categories.join(' · ') }}</div>
                     <h2 class="info-title">
                         {{ selectedProduct.title }} · {{ selectedProduct.code }}
                     </h2>

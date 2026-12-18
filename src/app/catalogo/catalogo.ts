@@ -66,17 +66,23 @@ export class CatalogoComponent implements OnInit {
   // Productos filtrados y ordenados
   get filteredProducts(): Producto[] {
     const term = this.searchTerm.trim().toLowerCase();
+    const selectedCat = this.selectedCategory.toLowerCase();
 
     const filtered = this.products.filter((item) => {
+      // Verifica si alguna de las categorías del producto coincide con la seleccionada
       const matchCategory =
-        this.selectedCategory === 'Todas' || item.category === this.selectedCategory;
+        this.selectedCategory === 'Todas' ||
+        item.categories.some((cat) => cat.toLowerCase() === selectedCat);
+
+      // También permite buscar por cualquiera de sus categorías en el buscador
       const matchSearch =
         !term ||
         item.title.toLowerCase().includes(term) ||
         item.code.toLowerCase().includes(term) ||
         item.brand.toLowerCase().includes(term) ||
         item.color.toLowerCase().includes(term) ||
-        item.category.toLowerCase().includes(term);
+        item.categories.some((cat) => cat.toLowerCase().includes(term));
+
       const matchPrice = !this.maxPrice || item.price <= this.maxPrice;
       const matchDiscount = !this.onlyDiscount || Boolean(item.discount);
 

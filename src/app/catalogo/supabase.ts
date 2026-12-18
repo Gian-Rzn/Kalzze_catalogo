@@ -31,7 +31,7 @@ export class SupabaseService {
       code: row.code,
       brand: row.brand,
       title: row.title,
-      category: row.category,
+      categories: Array.isArray(row.categories) ? row.categories : [],
       color: row.color,
       colorHex: row.color_hex,
       size: row.size,
